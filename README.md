@@ -4,7 +4,7 @@ Explicit, LLM-free Bayesian–Gaussian Process probabilistic models for predicti
 
 This repository provides the standalone Python implementations and frozen 25-site historical parameters accompanying:
 
-> **Agent-Assisted Exploration and Mechanism Distillation of Probabilistic Models for Undrained Shear Strength Prediction from CPTu**
+> **LLM-Agent-Assisted Exploration and Ablation of Probabilistic Models for Undrained Shear Strength Prediction from CPTu**
 > Jie Shi, Chao Shi, and Zhongkun Ouyang (*Computers and Geotechnics*, submitted)
 
 All five models run deterministically in pure `numpy` + `scipy` (~0.05–0.08 s per site on a single CPU core) with no MCMC sampling, no numerical hyperparameter refitting at deployment, and no LLM calls.
